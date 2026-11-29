@@ -7,18 +7,18 @@
 </p>
 
 <p align="center">
-  <a href="https://choosealicense.com/zh/licenses/mit/"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: AGPL-3.0"></a>
+  <a href="https://choosealicense.com/zh/licenses/mit/"><img src="https://img.shields.io/badge/License-AGPL-blue.svg" alt="License: AGPL-3.0"></a>
   <a href="https://www.harmonyos.com/"><img src="https://img.shields.io/badge/Platform-HarmonyOS-green.svg" alt="Platform: HarmonyOS"></a>
   <a href="https://developer.huawei.com/consumer/cn/arkts/"><img src="https://img.shields.io/badge/Language-ArkTS-orange.svg" alt="Language: ArkTS"></a>
 </p>
 
 ---
 
-**MusicFreeOH** 是开源插件化音乐播放器 [MusicFree](https://github.com/maotoumao/MusicFree)（作者：猫头猫）的 **HarmonyOS（鸿蒙）移植版**，使用 ArkTS / ArkUI 原生开发。
+> **MuWan** 是基于开源LX Music+MusicFree 的**HarmonyOS 原生音乐软件**，使用 ArkTS / ArkUI 原生开发。
 
-> 🙏 本项目参考于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
-> 🔗 原项目仓库：<https://github.com/maotoumao/MusicFree>
-> 🔗 插件项目仓库：<https://github.com/maotoumao/MusicFreePlugins>
+-🙏 本项目参考于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
+- 🔗原项目仓库：<https://github.com/maotoumao/MusicFree>
+- 🔗插件项目仓库：<https://github.com/maotoumao/MusicFreePlugins>
 
 ---
 ## 快速开始
