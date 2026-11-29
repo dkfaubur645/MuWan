@@ -16,7 +16,7 @@
 
 > **MuWan** 是基于开源LX Music+MusicFree 的**HarmonyOS 原生音乐软件**，使用 ArkTS / ArkUI 原生开发。
 
--🙏 本项目参考于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
+- 🙏 本项目参考于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
 - 🔗原项目仓库：<https://github.com/maotoumao/MusicFree>
 - 🔗插件项目仓库：<https://github.com/maotoumao/MusicFreePlugins>
 
