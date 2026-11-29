@@ -1,0 +1,24 @@
+/oh_modules
+**/build
+/.hvigor
+.cxx
+/.clangd
+/.clang-format
+/.clang-tidy
+**/.test
+/.appanalyzer
+/.bitfun
+/.idea/
+/.merkle-snapshot.json
+/.workbuddy
+/.appImage
+/docs
+/ziyuan
+
+# 本地环境与构建日志
+/local.properties
+*.log
+
+# 一次性临时分析工具
+/ArrowCheck.java
+/DiffCheck.java

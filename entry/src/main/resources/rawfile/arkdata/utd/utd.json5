@@ -1,0 +1,36 @@
+{
+  "UniformDataTypeDeclarations": [
+    {
+      "TypeId": "com.muwan.music.song",
+      "BelongingToTypes": ["general.plain-text"],
+      "FilenameExtensions": [".mfsong"],
+      "MIMETypes": ["text/x-musicfree-song"],
+      "Description": "MusicFree song share file.",
+      "ReferenceURL": ""
+    },
+    {
+      "TypeId": "com.muwan.music.sheets",
+      "BelongingToTypes": ["general.json"],
+      "FilenameExtensions": [".mfsheets"],
+      "MIMETypes": ["application/x-musicfree-sheets"],
+      "Description": "MusicFree sheets share file.",
+      "ReferenceURL": ""
+    },
+    {
+      "TypeId": "com.muwan.music.plugin",
+      "BelongingToTypes": ["general.java-script"],
+      "FilenameExtensions": [".mfplugin"],
+      "MIMETypes": ["application/x-musicfree-plugin"],
+      "Description": "MusicFree plugin share file.",
+      "ReferenceURL": ""
+    },
+    {
+      "TypeId": "com.muwan.music.sub",
+      "BelongingToTypes": ["general.plain-text"],
+      "FilenameExtensions": [".mfsub"],
+      "MIMETypes": ["text/x-musicfree-subscription"],
+      "Description": "MusicFree subscription source share file.",
+      "ReferenceURL": ""
+    }
+  ]
+}
