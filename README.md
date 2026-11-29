@@ -16,7 +16,7 @@
 
 **MusicFreeOH** 是开源插件化音乐播放器 [MusicFree](https://github.com/maotoumao/MusicFree)（作者：猫头猫）的 **HarmonyOS（鸿蒙）移植版**，使用 ArkTS / ArkUI 原生开发。
 
-> 🙏 本项目移植于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
+> 🙏 本项目参考于猫头猫的 MusicFree，感谢原项目提供的优秀设计与插件生态。
 > 🔗 原项目仓库：<https://github.com/maotoumao/MusicFree>
 > 🔗 插件项目仓库：<https://github.com/maotoumao/MusicFreePlugins>
 
@@ -24,9 +24,8 @@
 ## 快速开始
 
 1. **下载安装**
-    - 从 [Releases](https://github.com/qitinyu/Sumy-Music/releases) 下载最新版 `.hap` 包，使用[侧载](https://yqamm.top/posts/harmony/260713hokit/)
+    - 从 [Releases](https://github.com/qitinyu/MuWan/releases) 下载最新版 `.hap` 包，使用[侧载](https://yqamm.top/posts/harmony/260713hokit/)
    安装到 HarmonyOS (目前只支持移动端)。
-    - 安装后，首次启动Download文件夹里会自动创建 `MusicFreeOH` 文件夹，用于存储插件、订阅源、下载等数据
 
 2. **添加插件**
     - **推荐插件**：[MusicFreePlugins](https://github.com/maotoumao/MusicFreePlugins)（包含多个主流音乐平台插件）
@@ -44,7 +43,7 @@
 |--------------|--------------------------------------------------------------------|
 |  **插件化音源**   | 兼容 MusicFree 插件协议（`.js` 插件脚本），通过内置 WebView 引擎执行插件，一个插件即可接入一个音源     |
 |  **订阅源**     | 支持网络 / 本地导入订阅源（`.json` 插件列表、`.js` 单插件），一键同步更新，支持批量管理（全选 / 导出 / 删除） |
-|  **搜索与播放**   | 聚合多插件搜索、歌单、榜单、专辑、艺术家，支持音质选择、播放队列、单曲循环 / 列表循环 / 随机播放                |
+|  **搜索与播放**   | 聚合多插件搜索、歌单、榜单、专辑、艺术家，支持音质选择、播放队列、单曲循环 / 列表循环 / 随机播放 /LX歌单导入适配               |
 |  **自动换源 & 手动换源** | 不仅支持原版的自动换源功能，还支持手动批量更换音源，避免音源失效无法播放的问题                            |
 |  **歌词**      | 歌词解析与滚动展示、翻译歌词、本地歌词关联 、歌词下载                                        |
 |  **下载管理**    | 多任务并行下载、下载进度与状态展示、本地音乐扫描（内嵌封面 / 歌词支持）                              |
@@ -72,6 +71,7 @@
 1. 安装 [DevEco Studio](https://developer.huawei.com/consumer/cn/deveco-studio/)（**5.0 及以上版本**），并配置 HarmonyOS SDK
 2. 使用 DevEco Studio 打开本项目根目录，等待 ohpm 依赖同步完成
 3. 连接 HarmonyOS NEXT 设备或启动模拟器，配置签名后即可运行调试
+4. 测试设备：HUAWEI MATE 70 PRO
 
 **命令行构建：**
 
@@ -92,14 +92,15 @@ hvigorw assembleHap
 
 ## 📄 开源许可
 
-本项目基于 [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) 协议开源，同时遵循原项目 MusicFree 的开源协议要求。
+本项目基于 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) 协议开源，同时遵循原项目 MusicFree 的开源协议要求。
 
 ---
 
 ## 💖 致谢
 
-- [MusicFree](https://github.com/maotoumao/MusicFree) 及其作者 **猫头猫** —— 本项目移植自该项目
-- 所有 MusicFree 插件开发者
+- [MusicFree](https://github.com/maotoumao/MusicFree) 及其作者 **猫头猫** —— 本项目参考自该项目
+- [LX Music](https://github.com/lyswhut/lx-music-mobile)
+- 所有 MusicFree/LX Music 插件开发/提供者
 - 开源鸿蒙三方库[@xiaoye/date](https://ohpm.openharmony.cn/#/cn/detail/@xiaoye%2Fdate)
 - 开源鸿蒙三方库[@keke/color-picker](https://ohpm.openharmony.cn/#/cn/detail/@keke%2Fcolor-picker)
 - 开源鸿蒙三方库[@ospark/free-pcm](https://ohpm.openharmony.cn/#/cn/detail/@ospark%2Ffree-pcm)
@@ -107,11 +108,3 @@ hvigorw assembleHap
 
 ---
 
-
-## 👍 支持作者
-- 如果你也喜欢MusicFreeOH项目，欢迎打赏作者(微信/支付宝)
-<div align="center">
-  <img src=".appImage/erweima.png" width="35%">
-</div>
-> ⭐ 如果这个项目对你有帮助，欢迎给本项目MusicFreeOH和原项目 [MusicFree](https://github.com/maotoumao/MusicFree) 点个 Star 支持一下～
->
