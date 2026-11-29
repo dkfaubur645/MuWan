@@ -92,7 +92,7 @@ hvigorw assembleHap
 
 ## 📄 开源许可
 
-本项目基于 [Apache License 2.0](https://opensource.org/licenses/Apache-2.0) 协议开源，同时遵循原项目 MusicFree 的开源协议要求。
+本项目基于 [AGPL-3.0](https://opensource.org/licenses/AGPL-3,0) 协议开源，同时遵循原项目 MusicFree 的开源协议要求。
 
 ---
 
